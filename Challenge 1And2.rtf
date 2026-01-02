@@ -1,0 +1,217 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2822
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fnil\fcharset0 Menlo-Regular;\f1\fnil\fcharset0 Menlo-Bold;}
+{\colortbl;\red255\green255\blue255;\red0\green0\blue0;\red29\green226\blue223;\red50\green244\blue241;
+\red86\green32\blue244;}
+{\*\expandedcolortbl;;\csgray\c0;\cssrgb\c0\c90000\c90000;\cssrgb\c19572\c95778\c95688;
+\cssrgb\c41681\c25958\c96648;}
+\paperw11900\paperh16840\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\pard\tx560\tx1120\tx1680\tx2240\tx2800\tx3360\tx3920\tx4480\tx5040\tx5600\tx6160\tx6720\pardirnatural\partightenfactor0
+
+\f0\fs22 \cf2 \CocoaLigature0 Last login: Sat Dec 20 21:04:45 on ttys000\
+shoaiburrehmankhan@Mac ~ % docker --version      \
+Docker version 29.1.3, build f52814d\
+shoaiburrehmankhan@Mac ~ % docker ps             \
+CONTAINER ID   IMAGE     COMMAND   CREATED   STATUS    PORTS     NAMES\
+shoaiburrehmankhan@Mac ~ % docker run hello-world\
+Unable to find image 'hello-world:latest' locally\
+latest: Pulling from library/hello-world\
+198f93fd5094: Pull complete \
+95ce02e4a4f1: Download complete \
+Digest: sha256:d4aaab6242e0cace87e2ec17a2ed3d779d18fbfd03042ea58f2995626396a274\
+Status: Downloaded newer image for hello-world:latest\
+\
+Hello from Docker!\
+This message shows that your installation appears to be working correctly.\
+\
+To generate this message, Docker took the following steps:\
+ 1. The Docker client contacted the Docker daemon.\
+ 2. The Docker daemon pulled the "hello-world" image from the Docker Hub.\
+    (arm64v8)\
+ 3. The Docker daemon created a new container from that image which runs the\
+    executable that produces the output you are currently reading.\
+ 4. The Docker daemon streamed that output to the Docker client, which sent it\
+    to your terminal.\
+\
+To try something more ambitious, you can run an Ubuntu container with:\
+ $ docker run -it ubuntu bash\
+\
+Share images, automate workflows, and more with a free Docker ID:\
+ https://hub.docker.com/\
+\
+For more examples and ideas, visit:\
+ https://docs.docker.com/get-started/\
+\
+shoaiburrehmankhan@Mac ~ % docker --help\
+Usage:  docker [OPTIONS] COMMAND\
+\
+A self-sufficient runtime for containers\
+\
+Common Commands:\
+  run         Create and run a new container from an image\
+  exec        Execute a command in a running container\
+  ps          List containers\
+  build       Build an image from a Dockerfile\
+  bake        Build from a file\
+  pull        Download an image from a registry\
+  push        Upload an image to a registry\
+  images      List images\
+  login       Authenticate to a registry\
+  logout      Log out from a registry\
+  search      Search Docker Hub for images\
+  version     Show the Docker version information\
+  info        Display system-wide information\
+\
+Management Commands:\
+  ai*         Docker AI Agent - Ask Gordon\
+  builder     Manage builds\
+  buildx*     Docker Buildx\
+  compose*    Docker Compose\
+  container   Manage containers\
+  context     Manage contexts\
+  debug*      Get a shell into any image or container\
+  desktop*    Docker Desktop commands\
+  extension*  Manages Docker extensions\
+  image       Manage images\
+  init*       Creates Docker-related starter files for your project\
+  manifest    Manage Docker image manifests and manifest lists\
+  mcp*        Docker MCP Plugin\
+  model*      Docker Model Runner\
+  network     Manage networks\
+  offload*    Docker Offload\
+  plugin      Manage plugins\
+  sandbox*    Docker Sandbox\
+  sbom*       View the packaged-based Software Bill Of Materials (SBOM) for an image\
+  scout*      Docker Scout\
+  system      Manage Docker\
+  volume      Manage volumes\
+\
+Swarm Commands:\
+  swarm       Manage Swarm\
+\
+Commands:\
+  attach      Attach local standard input, output, and error streams to a running container\
+  commit      Create a new image from a container's changes\
+  cp          Copy files/folders between a container and the local filesystem\
+  create      Create a new container\
+  diff        Inspect changes to files or directories on a container's filesystem\
+  events      Get real time events from the server\
+  export      Export a container's filesystem as a tar archive\
+  history     Show the history of an image\
+  import      Import the contents from a tarball to create a filesystem image\
+  inspect     Return low-level information on Docker objects\
+  kill        Kill one or more running containers\
+  load        Load an image from a tar archive or STDIN\
+  logs        Fetch the logs of a container\
+  pause       Pause all processes within one or more containers\
+  port        List port mappings or a specific mapping for the container\
+  rename      Rename a container\
+  restart     Restart one or more containers\
+  rm          Remove one or more containers\
+  rmi         Remove one or more images\
+  save        Save one or more images to a tar archive (streamed to STDOUT by default)\
+  start       Start one or more stopped containers\
+  stats       Display a live stream of container(s) resource usage statistics\
+  stop        Stop one or more running containers\
+  tag         Create a tag TARGET_IMAGE that refers to SOURCE_IMAGE\
+  top         Display the running processes of a container\
+  unpause     Unpause all processes within one or more containers\
+  update      Update configuration of one or more containers\
+  wait        Block until one or more containers stop, then print their exit codes\
+\
+Global Options:\
+      --config string      Location of client config files (default\
+                           "/Users/shoaiburrehmankhan/.docker")\
+  -c, --context string     Name of the context to use to connect to the\
+                           daemon (overrides DOCKER_HOST env var and\
+                           default context set with "docker context use")\
+  -D, --debug              Enable debug mode\
+  -H, --host string        Daemon socket to connect to\
+  -l, --log-level string   Set the logging level ("debug", "info",\
+                           "warn", "error", "fatal") (default "info")\
+      --tls                Use TLS; implied by --tlsverify\
+      --tlscacert string   Trust certs signed only by this CA (default\
+                           "/Users/shoaiburrehmankhan/.docker/ca.pem")\
+      --tlscert string     Path to TLS certificate file (default\
+                           "/Users/shoaiburrehmankhan/.docker/cert.pem")\
+      --tlskey string      Path to TLS key file (default\
+                           "/Users/shoaiburrehmankhan/.docker/key.pem")\
+      --tlsverify          Use TLS and verify the remote\
+  -v, --version            Print version information and quit\
+\
+Run 'docker COMMAND --help' for more information on a command.\
+\
+For more help on how to use Docker, head to https://docs.docker.com/go/guides/\
+shoaiburrehmankhan@Mac ~ % docker image ls\
+                                                            
+\f1\b \cb3 i
+\f0\b0 \cb1  \cf4 Info \uc0\u8594  \cf2  \cb3  U \cb1  In Use\
+\pard\tx560\tx1120\tx1680\tx2240\tx2800\tx3360\tx3920\tx4480\tx5040\tx5600\tx6160\tx6720\pardirnatural\partightenfactor0
+
+\f1\b IMAGE
+\f0\b0                 
+\f1\b ID
+\f0\b0              
+\f1\b DISK USAGE
+\f0\b0    
+\f1\b CONTENT SIZE
+\f0\b0    
+\f1\b EXTRA
+\f0\b0 \
+
+\f1\b \cf5 hello-world:latest
+\f0\b0 \cf2    d4aaab6242e0       22.5kB         10.2kB   \cb3  U \cb1   \
+shoaiburrehmankhan@Mac ~ % docker ps -a\
+CONTAINER ID   IMAGE         COMMAND    CREATED         STATUS                     PORTS     NAMES\
+34b01d450e3d   hello-world   "/hello"   2 minutes ago   Exited (0) 2 minutes ago             kind_fermat\
+shoaiburrehmankhan@Mac ~ % docker start 34b01d450e3d -a\
+\
+Hello from Docker!\
+This message shows that your installation appears to be working correctly.\
+\
+To generate this message, Docker took the following steps:\
+ 1. The Docker client contacted the Docker daemon.\
+ 2. The Docker daemon pulled the "hello-world" image from the Docker Hub.\
+    (arm64v8)\
+ 3. The Docker daemon created a new container from that image which runs the\
+    executable that produces the output you are currently reading.\
+ 4. The Docker daemon streamed that output to the Docker client, which sent it\
+    to your terminal.\
+\
+To try something more ambitious, you can run an Ubuntu container with:\
+ $ docker run -it ubuntu bash\
+\
+Share images, automate workflows, and more with a free Docker ID:\
+ https://hub.docker.com/\
+\
+For more examples and ideas, visit:\
+ https://docs.docker.com/get-started/\
+\
+shoaiburrehmankhan@Mac ~ % docker run hello-world\
+\
+Hello from Docker!\
+This message shows that your installation appears to be working correctly.\
+\
+To generate this message, Docker took the following steps:\
+ 1. The Docker client contacted the Docker daemon.\
+ 2. The Docker daemon pulled the "hello-world" image from the Docker Hub.\
+    (arm64v8)\
+ 3. The Docker daemon created a new container from that image which runs the\
+    executable that produces the output you are currently reading.\
+ 4. The Docker daemon streamed that output to the Docker client, which sent it\
+    to your terminal.\
+\
+To try something more ambitious, you can run an Ubuntu container with:\
+ $ docker run -it ubuntu bash\
+\
+Share images, automate workflows, and more with a free Docker ID:\
+ https://hub.docker.com/\
+\
+For more examples and ideas, visit:\
+ https://docs.docker.com/get-started/\
+\
+shoaiburrehmankhan@Mac ~ % docker ps -a\
+CONTAINER ID   IMAGE         COMMAND    CREATED          STATUS                      PORTS     NAMES\
+70796d5d83bc   hello-world   "/hello"   10 seconds ago   Exited (0) 9 seconds ago              affectionate_shirley\
+34b01d450e3d   hello-world   "/hello"   3 minutes ago    Exited (0) 32 seconds ago             kind_fermat\
+shoaiburrehmankhan@Mac ~ % \
+}

@@ -1,0 +1,105 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2822
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fnil\fcharset0 Menlo-Regular;\f1\fnil\fcharset0 Menlo-Bold;}
+{\colortbl;\red255\green255\blue255;\red0\green0\blue0;\red86\green32\blue244;}
+{\*\expandedcolortbl;;\csgray\c0;\cssrgb\c41681\c25958\c96648;}
+\paperw11900\paperh16840\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\pard\tx560\tx1120\tx1680\tx2240\tx2800\tx3360\tx3920\tx4480\tx5040\tx5600\tx6160\tx6720\pardirnatural\partightenfactor0
+
+\f0\fs22 \cf2 \CocoaLigature0 shoaiburrehmankhan@Mac ~ % docker run --name alpine-ssh -p 22:22 -it alpine:latest\
+/ # ps -a\
+PID   USER     TIME  COMMAND\
+    1 root      0:00 /bin/sh\
+    7 root      0:00 ps -a\
+/ # apk update\
+v3.23.2-19-g4d93eb940e1 [https://dl-cdn.alpinelinux.org/alpine/v3.23/main]\
+v3.23.2-22-g579532e3b58 [https://dl-cdn.alpinelinux.org/alpine/v3.23/community]\
+OK: 27414 distinct packages available\
+/ # apk update\
+v3.23.2-19-g4d93eb940e1 [https://dl-cdn.alpinelinux.org/alpine/v3.23/main]\
+v3.23.2-22-g579532e3b58 [https://dl-cdn.alpinelinux.org/alpine/v3.23/community]\
+OK: 27414 distinct packages available\
+/ # apk search openssh\
+acf-openssh-0.11.2-r2\
+aconf-mod-openssh-0.8.1-r4\
+lxqt-openssh-askpass-2.3.0-r0\
+lxqt-openssh-askpass-doc-2.3.0-r0\
+lxqt-openssh-askpass-lang-2.3.0-r0\
+openssh-10.2_p1-r0\
+openssh-askpass-9.7_p1-r0\
+openssh-client-common-10.2_p1-r0\
+openssh-client-default-10.2_p1-r0\
+openssh-client-krb5-10.2_p1-r0\
+openssh-client-yash-completion-2.60-r0\
+openssh-dbg-10.2_p1-r0\
+openssh-doc-10.2_p1-r0\
+openssh-keygen-10.2_p1-r0\
+openssh-keysign-10.2_p1-r0\
+openssh-nftrules-10.2_p1-r0\
+openssh-server-10.2_p1-r0\
+openssh-server-common-10.2_p1-r0\
+openssh-server-common-openrc-10.2_p1-r0\
+openssh-server-krb5-10.2_p1-r0\
+openssh-server-pam-10.2_p1-r0\
+openssh-sftp-server-10.2_p1-r0\
+openssh-sk-helper-10.2_p1-r0\
+perl-net-openssh-0.84-r1\
+perl-net-openssh-doc-0.84-r1\
+/ # apk add openssh\
+( 1/10) Installing openssh-keygen (10.2_p1-r0)\
+( 2/10) Installing ncurses-terminfo-base (6.5_p20251123-r0)\
+( 3/10) Installing libncursesw (6.5_p20251123-r0)\
+( 4/10) Installing libedit (20251016.3.1-r0)\
+( 5/10) Installing openssh-client-common (10.2_p1-r0)\
+( 6/10) Installing openssh-client-default (10.2_p1-r0)\
+( 7/10) Installing openssh-sftp-server (10.2_p1-r0)\
+( 8/10) Installing openssh-server-common (10.2_p1-r0)\
+( 9/10) Installing openssh-server (10.2_p1-r0)\
+(10/10) Installing openssh (10.2_p1-r0)\
+Executing busybox-1.37.0-r30.trigger\
+OK: 15.6 MiB in 26 packages\
+/ # adduser larry\
+Changing password for larry\
+New password: \
+Retype password: \
+passwd: password for larry changed by root\
+/ # echo "larry ALL=(ALL) ALL" >> /etc/sudoers\
+/ # ssh-keygen -A\
+ssh-keygen: generating new host keys: RSA ECDSA ED25519 \
+/ # /usr/sbin/sshd\
+/ # ps -a\
+PID   USER     TIME  COMMAND\
+    1 root      0:00 /bin/sh\
+   19 root      0:00 sshd: /usr/sbin/sshd [listener] 0 of 10-100 startups\
+   20 root      0:00 ps -a\
+/ # ssh larry@localhost\
+The authenticity of host 'localhost (::1)' can't be established.\
+ED25519 key fingerprint is: SHA256:oJtiz4Cc7se7GScDuj6oJ0VKYYVrUY+BWgyCm+7dQsA\
+This key is not known by any other names.\
+Are you sure you want to continue connecting (yes/no/[fingerprint])? yes\
+Warning: Permanently added 'localhost' (ED25519) to the list of known hosts.\
+larry@localhost's password: \
+Welcome to Alpine!\
+\
+The Alpine Wiki contains a large amount of how-to guides and general\
+information about administrating Alpine systems.\
+See <https://wiki.alpinelinux.org/>.\
+\
+You can setup the system with the command: setup-alpine\
+\
+You may change this message by editing /etc/motd.\
+\
+503c0682328c:~$ whoami\
+larry\
+503c0682328c:~$ ls -la\
+total 12\
+drwxr-sr-x    2 larry    larry         4096 Dec 21 12:51 
+\f1\b \cf3 .
+\f0\b0 \cf2 \
+drwxr-xr-x    1 root     root          4096 Dec 21 12:46 
+\f1\b \cf3 ..
+\f0\b0 \cf2 \
+-rw-------    1 larry    larry           14 Dec 21 12:51 .ash_history\
+503c0682328c:~$ uname -a\
+Linux 503c0682328c 6.12.54-linuxkit #1 SMP Tue Nov  4 21:21:47 UTC 2025 aarch64 Linux\
+503c0682328c:~$ \
+}
